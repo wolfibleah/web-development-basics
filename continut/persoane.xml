@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<persoane>
+    <persoana id="1">
+        <nume>Popescu</nume>
+        <prenume>Ion</prenume>
+        <varsta>23</varsta>
+    </persoana>
+    <persoana id="2">
+        <nume>Aanei</nume>
+        <prenume>Cosmin</prenume>
+        <varsta>28</varsta>
+        <telefon>0758 527 490</telefon>
+        <experienta>Fara experienta.</experienta>
+        <mail>aanei.cosmin28@gmail.com</mail>
+    </persoana>
+    <adresa>
+        <strada>Str. Florilor</strada>
+        <numar>45</numar>
+        <localitate>Iasi</localitate>
+        <judet>Iasi</judet>
+        <tara>Romania</tara>
+    </adresa>
+</persoane>

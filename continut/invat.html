@@ -1,0 +1,61 @@
+
+<h1 class="main-title">Secțiuni</h1>
+<aside>
+    <ul>
+        <li>
+        <section id="Sectiunea1" >
+            <h1><a href="invat.html" target="_top">Informații generale</a></h1>
+            <p>Data și ora actuală: <span id='time'></span></p>
+            <p>Adresa URL a locației curente: <span id='current-location'></span></p>
+            <p>Locația curentă și informații despre browser: <span id='browser-info'></span></p>
+            <p>Sistemul de operare: <span id="system-info"></span></p>
+        </section>
+    </li>  
+        <li>
+        <section id="Sectiunea2">
+            <h1><a href="invat.html" target="_self">Desenează </a></h1>
+            <label for="lineColor">Selectează culoarea pentru contur:</label>
+            <input type="color" id="lineColour" name="lineColour" value="#ff0000"><br><br>
+            <label for="fillColor">Selectează culoarea de umplere:</label>
+            <input type="color" id="fillColor" name="fillColor" value="#ff0000"><br><br>
+            <canvas  width="300" height="200" style="border:1px solid #000000;" id='canvasReact'></canvas>
+        </section>
+    </li> 
+    <li>
+        <section id="Sectiunea3">
+            <h1><a href="invat.html" target="_self">Caractere</a></h1>
+            
+            <div>
+                <p class="addCaracter">Delimitează liniile/coloanele pentru a evidenția caracterul tău preferat :</p>
+                <input type="text" id="addRowNr"><br><br>
+                <label for="tableColor">Selectează culoarea:</label>
+                <input type="color" id="tableColor" name="tableColor" value="#ff0000"><br><br>
+                <button type="button" class="buttonInsert" id="clickButton1" onclick="addRow()">Inserează o linie nouă</button>
+                <button type="button" class="buttonInsert" id="clickButton2" onclick="addCol()">Inserează o coloană nouă</button>
+                <table id="addInTable">
+                    <tr>
+                        <td><strong>Nume</strong></td>
+                        <td><strong>Caracter</strong></td>
+                    </tr>
+                    <tr>
+                        <td>Loid Forger</td>
+                        <td>Tată</td>
+                    </tr>
+                    <tr>
+                        <td>Anya Forger</td>
+                        <td>Fiică</td>
+                    </tr>
+                    <tr>
+                        <td>Yor Forger</td>
+                        <td>Mamă</td>
+                    </tr>
+                    <tr>
+                        <td>Bond Forger</td>
+                        <td>Câine</td>
+                    </tr>
+                </table>
+            </div>
+        </section>
+    </li> 
+    </ul>
+</aside>

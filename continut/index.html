@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ro-RO">
+    <head>
+        <meta charset="utf-8"> 
+        <title> Acasă </title>
+        <link rel="stylesheet" href="css/stil.css">
+        <meta name="viewport" content="width=device-width, initial-scale=1" />
+        <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+    </head>
+    <body>
+        <header class="container">
+            <nav class="navbar">
+                <a class="navbar" onclick="schimbaContinut('acasa')">Acasă</a>
+                <a class="navbar" onclick="schimbaContinut('despre')">Despre</a>
+                <a class="navbar" onclick="schimbaContinut('video')">Video</a>
+                <a class="navbar" onclick="schimbaContinut('inregistreaza')">Înregistrare</a>
+                <a class="navbar" onclick="schimbaContinut('invat')">Învăț</a>
+                <a class="navbar" onclick="schimbaContinut('desen')">Desen</a>
+                <a class="navbar" onclick="schimbaContinut('persoane', 'js/persoane.js', 'incarcaPersoane')">Persoane</a>
+            </nav>
+        </header>
+
+        <main id="continut">
+            <h1 class="main-title">Totul despre Site-ul nostru:</h1>
+            <ul class="main-description">
+                <li class="main-home"> Pagina <a href="index.html">Acasă</a> conține <strong>informații</strong> despre conținutul fiecărei secțiuni ale site-ului.</li>
+                <li class="main-home">Pagina <a href="despre.html">Despre</a> contine informatii despre anime-ul <em>Spy x Family.</em>.</li>
+                <li class="main-home">Pagina <a href="video.html">Video</a> contine fișiere video de pe YouTube despre anime-ul Spy x Family.</li>
+                <li class="main-home">Pagina <a href="inregistreaza.html">Inregistreaza</a> permite crearea și completarea unui <strong>profil personal</strong>.</li>
+            </ul> 
+       
+            <img class="main-img" src="imagini/poza1.png" width=100% src="Spy Family Photo">
+        </main>
+        <script src="js/script.js"></script>
+        <footer>
+            <div>
+                <p>© 2023 SPYxFAMILY_FanPage All rights reserved.</p>
+            </div>
+        </footer>
+    </body>
+</html>
